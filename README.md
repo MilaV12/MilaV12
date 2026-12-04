@@ -49,7 +49,7 @@
 
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
-| Detección de fraude bancario (proyecto académico) | Modelos de Machine Learning para identificar transacciones de riesgo; el mejor desempeño lo obtuvo LightGBM | Python, Pandas, Scikit-Learn, LightGBM |
+| [Detección de fraude bancario](https://github.com/MilaV12/trabajo-grado-deteccion-fraude) | Trabajo de grado en equipo: simulador de transacciones, API antifraude y monitor web; modelos de Machine Learning, el mejor fue LightGBM | Python, Flask, Scikit-Learn, LightGBM |
 | [Deadline](https://github.com/MilaV12/Deadline) | Videojuego 2D de mundo abierto postapocalíptico, desarrollado en equipo | Unity, C# |
 | [Shadows of Skaldheim](https://github.com/MilaV12/shadows-of-skaldheim) | RPG 2D inspirado en Pokémon (en desarrollo): menú, ajustes y música | Python, Pygame, Tiled |
 | [Amigo Secreto](https://github.com/MilaV12/Juego-Amigo-Secreto) | App web para sortear un amigo secreto (desafío Alura Latam – ONE) | JavaScript, HTML, CSS |
